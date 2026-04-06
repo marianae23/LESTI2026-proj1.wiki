@@ -1,5 +1,7 @@
 # A sintaxe básica do Markdown
 
+[Link para a página extendida](Sintaxe-Extendida)
+
 Acima está um exemplo de um cabeçalho de nível 1. Não esquecer o espaço depois do cabeçalho de nível 1.
 Não esquecer o espaço depois do sinal #
 
@@ -59,4 +61,53 @@ Outra forma de criar links:
 ## Links
 
 Vamos criar um link para o [github](https://github.com/)
->>>>>>> ad96e76c62a8638092ebb06c16428cec2a6c69b8
+
+## Imagens
+
+Para inserir imagens é o link, com ! antes
+
+![imagem](https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUycnYxbHhseGt6bmNsZDNrZTBrZnllanRqY2VyeXo2cTBkemFiODU4ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/W6cSHxAxM6KrA6y9JE/200w.gif)
+
+
+## código
+
+o código pode aparecer na mesma linha usando `print("hello")`, o código está no "meio" do texto.
+
+para "blocos" de código, vamos usar ```
+
+```
+n = int(input("um número inteiro: "))
+
+y = 2* n
+```
+
+## Citações
+
+para citar algp/alguem >
+>oii
+
+## Tabelas
+| Nome | Número | Morada |
+|-----:|:-------|:------:|
+|12345 | José   |Faro    |
+
+
+## Emojis
+
+escrever o nome do emoji entre:
+exemplo :smile:
+
+
+## Listas de tarefas
+
+- [x] tarefa 1
+- [ ] tarefa 2
+- [ ] tarefa 3
+
+## Alertas 
+
+Apenas válido no github 
+
+
+
+
