@@ -33,3 +33,7 @@ outro exemplo:
 - **_Negrito italico_**
 - ~~riscado~~ , escrevendo entre dois sinais ~~
 - ``fonte de espaçamento``
+
+## Links
+
+Vamos criar um link para o [github](https://github.com/)
