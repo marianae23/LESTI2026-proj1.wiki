@@ -20,3 +20,16 @@ outro exemplo:
 7. item 7
 7. item 7 
 7. item 7
+
+### Listas não ordenadas (_bullet_)
+- item 1
+- item 2
+  - item 2.5
+- item 3
+
+## Realces
+- _italico_, escrevendo o texto dois _
+- **negrito**, escrevendo o texto entre dois sinais**
+- **_Negrito italico_**
+- ~~riscado~~ , escrevendo entre dois sinais ~~
+- ``fonte de espaçamento``
