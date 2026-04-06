@@ -33,3 +33,24 @@ outro exemplo:
 - **_Negrito italico_**
 - ~~riscado~~ , escrevendo entre dois sinais ~~
 - ``fonte de espaçamento``
+
+## links 
+
+Links são criados utilizando parenteses retos imediatamente seguidos de parenteses curvos ``[]()``
+
+Vamos exemplificar com uma lista de alguns links:
+
+-[Github](https://github.com/)
+
+Outra forma de criar links:
+
+- [Google][Google search]
+- [Markdown Guide]
+
+
+
+
+
+
+[Google search]: https://www.google.com/?hl=pt_pt
+[Markdown Guide]: https://www.markdownguide.org/
