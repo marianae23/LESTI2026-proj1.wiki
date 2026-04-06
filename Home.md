@@ -34,6 +34,7 @@ outro exemplo:
 - ~~riscado~~ , escrevendo entre dois sinais ~~
 - ``fonte de espaçamento``
 
+<<<<<<< HEAD
 ## links 
 
 Links são criados utilizando parenteses retos imediatamente seguidos de parenteses curvos ``[]()``
@@ -54,3 +55,8 @@ Outra forma de criar links:
 
 [Google search]: https://www.google.com/?hl=pt_pt
 [Markdown Guide]: https://www.markdownguide.org/
+=======
+## Links
+
+Vamos criar um link para o [github](https://github.com/)
+>>>>>>> ad96e76c62a8638092ebb06c16428cec2a6c69b8
